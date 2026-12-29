@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     farmer_id: str = "frm_7f3a9c2e"
     farmer_name: str = "Nimal Perera"
 
-    chat_model: str = "openai:gpt-5.6-terra"
+    chat_model: str = "openai:gpt-6.1-terra"
     embedding_model: str = "text-embedding-3-small"
     embedding_dimension: int = 1536
 
@@ -56,4 +56,4 @@ class Settings(BaseSettings):
     max_tool_calls: int = 10
 
     # The LLM-as-judge used by evals/. Pin it; change it on purpose.
-    judge_model: str = "openai:gpt-5.6-luna"
+    judge_model: str = "openai:gpt-6-luna"
